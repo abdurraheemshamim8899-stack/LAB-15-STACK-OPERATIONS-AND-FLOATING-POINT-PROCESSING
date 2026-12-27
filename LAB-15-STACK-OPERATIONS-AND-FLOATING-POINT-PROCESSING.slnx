@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LAB-15-STACK-OPERATIONS-AND-FLOATING-POINT-PROCESSING/LAB-15-STACK-OPERATIONS-AND-FLOATING-POINT-PROCESSING.vcxproj" Id="73e421db-906d-4be2-96ad-d28f96e90e04" />
+</Solution>
